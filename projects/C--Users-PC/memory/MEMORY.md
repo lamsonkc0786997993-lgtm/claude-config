@@ -1,7 +1,7 @@
 - [User profile](user-profile.md) — Vietnamese speaker on Windows 11; reply in Vietnamese; wants work done end-to-end and tested
 - [Working preferences](working-preferences.md) — verify before "xong"; never restart Om yourself; give full-path `!` commands when auto mode blocks
 - [OmniRoute = "Om"](omniroute-nickname-om.md) — user calls their local OmniRoute gateway "Om" (localhost:20128, C:\Users\PC\OmniRoute)
-- [Om providers status](om-providers-status.md) — working free/Gemini models, security config, CHANGEME password, pending items (as of 2026-11-11)
+- [Om providers status](om-providers-status.md) — providers, combo, bảo mật từng máy; 2026-12-03 máy bàn: Om nghe 0.0.0.0, combo sonnet rơi về Claude thật
 - [Claude Chat web page](claude-web-chat-setup.md) — self-hosted chat at claude-web-chat\: files, features, safe restart/test/data rules
 - [Claude Code add-ons](claude-code-addons.md) — Superpowers plugin, desktop shortcuts Ctrl+Alt+C/O/W, claude-mem declined
 - [Agent Reach installed](agent-reach-installed.md) — read-only web/YouTube/GitHub CLI at ~\.local\bin; use --python 3.12 with uv
@@ -24,3 +24,4 @@
 - [Máy bàn: tối ưu RAM & phần mềm](may-ban-phan-mem-toi-uu-ram.md) — RinKey-lite thay UniKey, Stream Tube 4K, Rust/PS7/Hunk đã cài, cách hoàn tác
 - [Giao việc cho agy](agy-khung-ben-phai-orca.md) — mặc định gõ vào ô agy/agy2 trong Orca để user quan sát; giao.py chỉ khi bảo chạy ngầm
 - [WinRust đã thử và xoá](winrust-da-thu-va-xoa.md) — taskbar thay thế giật trên build 26300; đã gỡ + xoá mã nguồn, đừng đề xuất lại
+- [Mở Orca tự bật Om + agy](mo-orca-tu-bat-om-agy.md) — máy bàn: mo-orca.ps1 (Ctrl+Alt+R), Claude Code (Om) Ctrl+Alt+O; Om mở ở tab riêng + ô claude trong Orca; phiên thường qua Om nhờ biến môi trường User; khởi động lạnh đang thử 2026-12-03; đã tăng tốc + chờ ô song song 2026-12-03, đo lạnh 15,6s; đã gửi lệnh song song, đang đo lại bản mới; cách 3 (mở sẵn Orca lúc đăng nhập) chờ user duyệt

@@ -25,3 +25,5 @@ Thư viện: `H:\iContent\assets\nhan-vat\tam-quoc\` — `anh/<slug>.png` + `nha
 
 **Why:** giữ gương mặt/trang phục nhất quán giữa các tập.
 **How to apply:** tạo tập mới bằng `tao_tap_moi.tao_tap(title, [tên...])` (trả về store, sid), rồi apply_script thêm cảnh, generate_scene_image, render_story. Nhân vật mới: vẽ ref xong thì copy ảnh vào `anh/` và thêm vào nhan-vat.json NGAY. Tập đã xuất: Di Lăng (71,6 s), Xích Bích (66,6 s) ở `H:\iContent\output`.
+
+**LƯU Ý 2026-11-21:** iContent đã bị gỡ, dự án chuyển sang iCast (xem [[icast-tools]]). Đường dẫn H:\iContent\ trong ghi chú này nay là H:\iContent-du-lieu\ (chỉ còn dữ liệu), phần mềm không còn.

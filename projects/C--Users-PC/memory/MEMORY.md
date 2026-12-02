@@ -1,4 +1,4 @@
-﻿- [User profile](user-profile.md) — Vietnamese speaker on Windows 11; reply in Vietnamese; wants work done end-to-end and tested
+- [User profile](user-profile.md) — Vietnamese speaker on Windows 11; reply in Vietnamese; wants work done end-to-end and tested
 - [Working preferences](working-preferences.md) — verify before "xong"; never restart Om yourself; give full-path `!` commands when auto mode blocks
 - [OmniRoute = "Om"](omniroute-nickname-om.md) — user calls their local OmniRoute gateway "Om" (localhost:20128, C:\Users\PC\OmniRoute)
 - [Om providers status](om-providers-status.md) — working free/Gemini models, security config, CHANGEME password, pending items (as of 2026-11-11)
@@ -17,3 +17,10 @@
 - [Phong cách kể chuyện Tam Quốc](phong-cach-ke-chuyen-tam-quoc.md) — quy tắc duyệt cảnh/nhân vật/ảnh mẫu của user, chỉ cho dự án truyện iContent; đọc trước khi tạo hay sửa tập
 - [Ổ H đã dọn](o-h-layout.md) — H:\ cái gì không được di chuyển (HF, iContent, ZaloData, FreeCut) và bố cục thư mục mới
 - [Công cụ dựng phim hoạt hình (đang bàn)](xuong-hoat-hinh-tool-ban-ve.md) — học "Xưởng Hoạt Hình Code", 3 hướng A/B/C trên nền iContent; CHƯA làm, chờ user chọn
+- [Dây chuyền phim ngắn TikTok](phim-ngan-tiktok-pipeline.md) — Tổng đạo diễn + HyperFrames + Flow; thiết kế đã duyệt, 4 bước; bước 1 (thử HyperFrames) xong 2026-11-20, làm tiếp bước 2
+- [Trình Dựng (viết lại iCast+iContent)](trinh-dung-viet-lai.md) — khung ở H:\Cong-cu\TrinhDung chạy được; nghiên cứu + KE-HOACH.md trong nghien-cuu\; mai hỏi 7 câu rồi làm M0–M5
+- [iCast (đã xoá bản cũ)](icast-tools.md) — xoá sạch iCast cũ + iCast-Tools + /icast 2026-11-22, chờ cài bản mới; ghi chú CIT Voice, video-shotcraft
+- [agent-desktop được phép](agent-desktop-permission.md) — dùng agent-desktop điều khiển GUI, bỏ chụp màn hình/toạ độ; mẹo gõ dán clipboard
+- [Máy bàn: tối ưu RAM & phần mềm](may-ban-phan-mem-toi-uu-ram.md) — RinKey-lite thay UniKey, Stream Tube 4K, Rust/PS7/Hunk đã cài, cách hoàn tác
+- [Giao việc cho agy](agy-khung-ben-phai-orca.md) — mặc định gõ vào ô agy/agy2 trong Orca để user quan sát; giao.py chỉ khi bảo chạy ngầm
+- [WinRust đã thử và xoá](winrust-da-thu-va-xoa.md) — taskbar thay thế giật trên build 26300; đã gỡ + xoá mã nguồn, đừng đề xuất lại

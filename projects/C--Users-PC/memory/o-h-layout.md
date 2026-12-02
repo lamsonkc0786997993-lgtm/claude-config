@@ -21,3 +21,5 @@ User nhờ dọn ổ H vì nhìn rối. Đã làm 2026-11-17, nhật ký ở `H:
 
 **Why:** đừng đặt file/thư mục mới lung tung ở gốc H.
 **How to apply:** khi tạo thư mục mới trên H, chọn đúng nhóm trên. Cẩn thận Windows không phân biệt hoa thường: `Video` trùng `video` (FreeCut) — đó là lý do thư mục tải về tên `Video-tai-ve`. Không xóa `Sao-luu\Users (ban sao C)` (bản sao C 273 GB) khi chưa hỏi user.
+
+**LƯU Ý 2026-11-21:** iContent đã bị gỡ, dự án chuyển sang iCast (xem [[icast-tools]]). Đường dẫn H:\iContent\ trong ghi chú này nay là H:\iContent-du-lieu\ (chỉ còn dữ liệu), phần mềm không còn.

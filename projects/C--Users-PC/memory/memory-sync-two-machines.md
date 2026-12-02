@@ -18,3 +18,7 @@ Hai máy riêng, chỉ đồng bộ memory (không đồng bộ settings/hooks/O
 
 **Why:** Auto push khi SessionEnd bị hệ thống chặn (coi là rò dữ liệu) và script .ps1 có tiếng Việt không BOM lỗi trên PowerShell 5.1; user chọn pull tự động, push thủ công.
 **How to apply:** Script .ps1 phải ASCII. Hỏi "máy nào" trước khi nói laptop/máy bàn (đừng gán theo tên user). Máy bàn cần `-ExecutionPolicy Bypass` để chạy .ps1. Không đồng bộ `.env`/bí mật. Xem [[omniroute-nickname-om]], [[auto-memory-hook]], [[working-preferences]].
+
+Từ 2026-12-03 repo đồng bộ thêm `CLAUDE.md` và `skills/unslop-anything/` (commit 16ef9ab). Bản cho agy (`~\.gemini\config\skills\unslop-anything`, `~\.gemini\GEMINI.md`) chỉ có trên máy bàn, nằm ngoài repo.
+
+2026-12-03 thêm `skills/chia-viec/` vào repo (vì CLAUDE.md dùng tới). Cài trên laptop: `git pull` trong `~\.claude`. Không đi theo repo: settings.json/hooks (gồm hook gọi `scripts/set-status.js`), agy/agy2, Orca.

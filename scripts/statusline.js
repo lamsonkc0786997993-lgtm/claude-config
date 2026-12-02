@@ -32,7 +32,9 @@ process.stdin.on('end', () => {
 
   // Line 1: model and context window usage.
   const model = (d.model && (d.model.display_name || d.model.id)) || 'Claude';
-  const top = [`${dim}${model}${reset}`];
+  let state="Đang rảnh";try{state=require("fs").readFileSync(require("path").join(__dirname,"status.txt"),"utf8").trim()||state}catch(e){}
+const stT=state==="Đang làm"?`[1;33m● ${state}${reset}`:`[32m● ${state}${reset}`;
+const top=[stT,`${dim}${model}${reset}`];
   const ctx = d.context_window && d.context_window.used_percentage;
   if (typeof ctx === 'number') {
     top.push(`ctx ${color(ctx)}${Math.round(ctx)}%${reset}`);

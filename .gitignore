@@ -28,3 +28,12 @@
 !CLAUDE.md
 !skills/unslop-anything/
 !skills/unslop-anything/**
+
+# Skill chia-viec (CLAUDE.md can dung)
+!skills/chia-viec/
+!skills/chia-viec/**
+
+# File tam, file chay
+__pycache__/
+/scripts/status.txt
+%ProgramData%/

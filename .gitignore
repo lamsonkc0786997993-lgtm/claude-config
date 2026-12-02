@@ -23,3 +23,8 @@
 
 # Thư mục memory riêng của máy bàn (liên kết tới C--Users-PC)
 /projects/C--Users-Admin/
+
+# Quy tac chung va skill unslop-anything
+!CLAUDE.md
+!skills/unslop-anything/
+!skills/unslop-anything/**

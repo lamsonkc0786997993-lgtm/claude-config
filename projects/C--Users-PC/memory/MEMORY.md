@@ -26,6 +26,7 @@
 - [Giao việc cho agy](agy-khung-ben-phai-orca.md) — mặc định gõ vào ô agy/agy2 trong Orca để user quan sát; giao.py chỉ khi bảo chạy ngầm
 - [WinRust đã thử và xoá](winrust-da-thu-va-xoa.md) — taskbar thay thế giật trên build 26300; đã gỡ + xoá mã nguồn, đừng đề xuất lại
 - [Mở Orca tự bật Om + agy](mo-orca-tu-bat-om-agy.md) — máy bàn: mo-orca.ps1 (Ctrl+Alt+R), Claude Code (Om) Ctrl+Alt+O; Om mở ở tab riêng + ô claude trong Orca; phiên thường qua Om nhờ biến môi trường User; khởi động lạnh đang thử 2026-12-03; đã tăng tốc + chờ ô song song 2026-12-03, đo lạnh 15,6s; đã gửi lệnh song song, đang đo lại bản mới; cách 3 (mở sẵn Orca lúc đăng nhập) chờ user duyệt
+- [Orca trên laptop](orca-laptop-setup.md) — Orca 1.4.287 + mo-orca.ps1 (Ctrl+Alt+R) + gói tiếng Việt; agy2 chờ user đăng nhập; ANTHROPIC_BASE_URL User qua Om (2026-12-03)
 - [Zalo agent + n8n](zalo-agent-n8n.md) — Dashboard Zalo công trình (zalo-agent): gõ **/duanzalo** để nạp lại điểm dừng, việc tồn, quy tắc; đang giai đoạn thử nghiệm; kèm Plan AI + Sổ tay AI
 - [Mẫu trang lập kế hoạch](plan-page-template.md) — plan = trang web sửa trực tiếp; "mở plan" = bật :3200 + mở Opera; bản chung "Plan AI" (artifact có link) cho dự án khác
 - [Giao diện: chụp ảnh trước khi đăng](ui-verify-by-screenshot.md) — phải nhìn ảnh thật, bám mẫu user đưa

@@ -1,4 +1,4 @@
-- [User profile](user-profile.md) — Vietnamese speaker on Windows 11; reply in Vietnamese; wants work done end-to-end and tested
+﻿- [User profile](user-profile.md) — Vietnamese speaker on Windows 11; reply in Vietnamese; wants work done end-to-end and tested
 - [Working preferences](working-preferences.md) — verify before "xong"; never restart Om yourself; give full-path `!` commands when auto mode blocks
 - [OmniRoute = "Om"](omniroute-nickname-om.md) — user calls their local OmniRoute gateway "Om" (localhost:20128, C:\Users\PC\OmniRoute)
 - [Om providers status](om-providers-status.md) — providers, combo, bảo mật từng máy; 2026-12-03 máy bàn: Om nghe 0.0.0.0, combo sonnet rơi về Claude thật
@@ -10,6 +10,7 @@
 - [QS AI tools & Zalo](qs-ai-tools-zalo-research.md) — tools researched/declined (Perplexity, Firecrawl, PostHog, Composio); Zalo cá nhân summary skill deleted
 - [Token saving](token-saving.md) — default model Sonnet; delegate side work to haiku/sonnet subagents; read narrowly
 - [Video 3D piezo lighter](video-3d-piezo-lighter-project.md) — kênh "2 Phút Học Thêm", quy tắc 3d.md, dự án bật lửa piezo, môi trường chưa xác nhận
+- [Soạn tin nhắn không giọng AI](drafting-messages-no-ai-tone.md) — tin gửi đối tác/chủ nhà phải như người nhắn Zalo thật
 - [Đồng bộ memory 2 máy](memory-sync-two-machines.md) — laptop(PC)/máy bàn(Admin) qua GitHub claude-config; pull tự động, /push-memory thủ công
 - [Message tags /noi, /yc](message-tags-noi-yc.md) — /noi = statement, only acknowledge; /yc = request, act and report
 - [Thư viện nhân vật TikTok](tiktok-story-character-library.md) — 9 nhân vật chibi Tam Quốc ở H:\iContent\assets\nhan-vat\tam-quoc\; tập mới dùng tao_tap_moi.py; vẽ nhân vật mới phải lưu vào đây
@@ -25,3 +26,13 @@
 - [Giao việc cho agy](agy-khung-ben-phai-orca.md) — mặc định gõ vào ô agy/agy2 trong Orca để user quan sát; giao.py chỉ khi bảo chạy ngầm
 - [WinRust đã thử và xoá](winrust-da-thu-va-xoa.md) — taskbar thay thế giật trên build 26300; đã gỡ + xoá mã nguồn, đừng đề xuất lại
 - [Mở Orca tự bật Om + agy](mo-orca-tu-bat-om-agy.md) — máy bàn: mo-orca.ps1 (Ctrl+Alt+R), Claude Code (Om) Ctrl+Alt+O; Om mở ở tab riêng + ô claude trong Orca; phiên thường qua Om nhờ biến môi trường User; khởi động lạnh đang thử 2026-12-03; đã tăng tốc + chờ ô song song 2026-12-03, đo lạnh 15,6s; đã gửi lệnh song song, đang đo lại bản mới; cách 3 (mở sẵn Orca lúc đăng nhập) chờ user duyệt
+- [Zalo agent + n8n](zalo-agent-n8n.md) — Dashboard Zalo công trình (zalo-agent): gõ **/duanzalo** để nạp lại điểm dừng, việc tồn, quy tắc; đang giai đoạn thử nghiệm; kèm Plan AI + Sổ tay AI
+- [Mẫu trang lập kế hoạch](plan-page-template.md) — plan = trang web sửa trực tiếp; "mở plan" = bật :3200 + mở Opera; bản chung "Plan AI" (artifact có link) cho dự án khác
+- [Giao diện: chụp ảnh trước khi đăng](ui-verify-by-screenshot.md) — phải nhìn ảnh thật, bám mẫu user đưa
+- [Thư mục KIEN TRUC XANH 2026](kien-truc-xanh-2026-folders.md) — bố cục hồ sơ công trình trên E:, quy tắc xóa file trùng bằng hash
+- [Mở trang bằng Opera](user-browser-opera.md) — dùng Opera để mở web cho user; mẹo môi trường Windows (Write thay heredoc)
+- [Báo cáo công trình Vùng 3 (Excel)](bao-cao-cong-trinh-vung-3-excel.md) — sửa lỗi nút macro + bản KHÔNG MACRO xlsx trong Downloads (2026-11-29)
+- [Xuất DWG bằng ezdxf + AutoCAD COM](cad-dwg-export-workflow.md) — quy trình vẽ mặt bằng 1:1 mm ra DWG, mẹo accoreconsole treo
+- [Đánh giá bộ gõ RinKey](rinkey-evaluation.md) — bộ gõ chính, đã tối ưu RAM ~15MB tại C:\rkdn\out, UniKey đã xóa (2026-12-02)
+- [Glance dashboard](glance-dashboard-installed.md) — cài thử tại C:\Users\PC\glance, localhost:8080, chưa tự khởi động; kèm Prism DM chưa cài
+- [Dự án bóc dự toán kiểu Eta](du-toan-eta-project.md) — plan :3201 tại du-toan-eta\ke-hoach, bản phác 5 màn (Tiên lượng kiểu Eta nối Tổng hợp + 3 phương án), đã chốt PA1/PA2 nhà thầu mua VT; chờ user chỉnh plan
